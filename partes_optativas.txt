@@ -1,0 +1,6 @@
+Partes optativas implementadas:
+
+He implementado las siguientes partes optativas:
+
+1. Botones opcionales de reinicio de juego y reglas.
+2. Atajos de teclado para jugar, reiniciar el juego y mostrar las reglas.
